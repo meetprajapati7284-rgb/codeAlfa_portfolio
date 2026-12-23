@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — BCA Student &amp; Frontend Developer</title>
+  <meta
+    name="description"
+    content="Personal developer portfolio of a BCA Student and Frontend Developer built for the CodeAlpha Frontend Development Internship Task 3. Featuring skills in HTML, CSS, JavaScript, PHP, MySQL, and Basic Excel."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0d10'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e8a838'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (technical labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle tactile grain texture overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <!-- CUSTOMIZE: Replace "Your Name" below with your actual name -->
+      <a href="#home" class="brand" aria-label="Go to top">
+        <span class="brand-name">Your Name</span><span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-mobile-cta">
+          <button type="button" class="btn btn-outline btn-sm js-download-resume" id="mobileResumeBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Resume
+          </button>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm js-download-resume" id="navResumeBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Resume
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+    </nav>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HOME / HERO ==================== -->
+    <section class="hero section" id="home" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>CodeAlpha Internship &middot; Task 03</span>
+          </div>
+
+          <!-- CUSTOMIZE: Replace "Your Name" below with your real full name -->
+          <h1 class="hero-title" id="heroTitle">
+            Your Name<span class="accent-dot" aria-hidden="true">.</span>
+          </h1>
+
+          <p class="hero-role">
+            BCA Student &amp; Frontend Developer
+          </p>
+
+          <p class="hero-description">
+            I build clean, responsive, and user-focused web interfaces using modern HTML, CSS,
+            and JavaScript—backed by foundational skills in PHP, MySQL, and structured data tools.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="heroProjectsBtn">
+              View Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+
+            <button type="button" class="btn btn-secondary js-download-resume" id="heroResumeBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </button>
+          </div>
+
+          <a href="#contact" class="hero-text-link">
+            Or send a message directly
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Editorial code-inspired developer specification card -->
+        <aside class="hero-panel reveal reveal-delay-1" aria-label="Developer profile summary">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="code-filename">profile.config.js</span>
+              <span class="code-status">ES6</span>
+            </div>
+
+            <pre class="code-body"><code><span class="tok-kw">const</span> <span class="tok-id">developer</span> = {
+  <span class="tok-key">name</span>:       <span class="tok-str">"Your Name"</span>,
+  <span class="tok-key">education</span>:  <span class="tok-str">"BCA Student"</span>,
+  <span class="tok-key">role</span>:       <span class="tok-str">"Frontend Developer"</span>,
+  <span class="tok-key">internship</span>: <span class="tok-str">"CodeAlpha"</span>,
+  <span class="tok-key">stack</span>: [
+    <span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>, <span class="tok-str">"JavaScript"</span>,
+    <span class="tok-str">"PHP"</span>, <span class="tok-str">"MySQL"</span>, <span class="tok-str">"Excel"</span>
+  ],
+  <span class="tok-key">focus</span>:      <span class="tok-str">"Clean &amp; Responsive UI"</span>
+};</code></pre>
+          </div>
+
+          <div class="hero-metrics" aria-label="Portfolio highlights">
+            <div class="metric-item">
+              <span class="metric-value">03</span>
+              <span class="metric-label">Core Projects</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">06</span>
+              <span class="metric-label">Listed Skills</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Responsive</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>01 / About Me</span>
+          </div>
+          <h2 class="section-title" id="aboutTitle">
+            Turning fundamentals into thoughtful web experiences.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead-text">
+              I am a Bachelor of Computer Applications (BCA) student focused on frontend
+              development and practical web engineering. This portfolio was created as Task 3
+              for my CodeAlpha Frontend Development Internship.
+            </p>
+            <p>
+              I enjoy crafting interfaces that feel clear, structured, and responsive across
+              phones, tablets, and desktops. On the frontend, I work with semantic HTML, modern
+              CSS layout systems, and clean JavaScript interactions.
+            </p>
+            <p>
+              Alongside UI development, I have foundational experience with PHP, MySQL, and
+              Basic Excel—allowing me to connect user-facing screens with structured databases,
+              CRUD workflows, and organized tabular data.
+            </p>
+          </div>
+
+          <dl class="facts-list reveal reveal-delay-1">
+            <div class="fact-row">
+              <dt>Program</dt>
+              <dd>Bachelor of Computer Applications (BCA)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Role</dt>
+              <dd>Frontend Developer</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Internship</dt>
+              <dd>CodeAlpha &mdash; Frontend Development</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Submission</dt>
+              <dd>Task 3 &middot; Personal Portfolio Website</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Focus Areas</dt>
+              <dd>Responsive Design, UI Polish &amp; Web Basics</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="principles-grid reveal">
+          <article class="principle-item">
+            <span class="principle-index">01</span>
+            <h3 class="principle-title">Semantic Structure</h3>
+            <p class="principle-text">
+              Writing meaningful HTML5 markup that supports accessibility, clarity, and
+              reliable search visibility.
+            </p>
+          </article>
+
+          <article class="principle-item">
+            <span class="principle-index">02</span>
+            <h3 class="principle-title">Responsive Craft</h3>
+            <p class="principle-text">
+              Designing fluid grids, typography, and controls that adapt naturally from small
+              mobile screens to wide monitors.
+            </p>
+          </article>
+
+          <article class="principle-item">
+            <span class="principle-index">03</span>
+            <h3 class="principle-title">Interactive Logic</h3>
+            <p class="principle-text">
+              Adding purposeful JavaScript transitions, filtering, validation, and micro-interactions
+              without unnecessary clutter.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section skills" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>02 / Skills &amp; Tools</span>
+          </div>
+          <h2 class="section-title" id="skillsTitle">
+            Technical Foundation
+          </h2>
+          <p class="section-subtitle">
+            Core technologies and tools I use to design, build, and organize web projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- HTML -->
+          <article class="skill-card reveal" data-level="88">
+            <div class="skill-top">
+              <span class="skill-category">Frontend</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">
+              Semantic HTML5 architecture, accessible forms, media embedding, and SEO-ready
+              document hierarchy.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-label">
+                <span>Core Strength</span>
+                <span class="skill-tag-mono">HTML5</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="HTML proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CSS -->
+          <article class="skill-card reveal reveal-delay-1" data-level="84">
+            <div class="skill-top">
+              <span class="skill-category">Frontend</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                  <line x1="3" y1="9" x2="21" y2="9" />
+                  <line x1="9" y1="21" x2="9" y2="9" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc">
+              Modern Flexbox &amp; Grid layouts, custom properties, responsive breakpoints,
+              hover states, and smooth keyframe animations.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-label">
+                <span>Proficient</span>
+                <span class="skill-tag-mono">CSS3</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="CSS proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="skill-card reveal reveal-delay-2" data-level="76">
+            <div class="skill-top">
+              <span class="skill-category">Frontend</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">
+              DOM manipulation, event handling, interactive UI components, form validation,
+              and clean ES6+ scripting.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-label">
+                <span>Intermediate</span>
+                <span class="skill-tag-mono">ES6+</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PHP -->
+          <article class="skill-card reveal" data-level="68">
+            <div class="skill-top">
+              <span class="skill-category">Backend</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                  <line x1="6" y1="6" x2="6.01" y2="6" />
+                  <line x1="6" y1="18" x2="6.01" y2="18" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="skill-name">PHP</h3>
+            <p class="skill-desc">
+              Server-side request handling, form processing, session logic, and CRUD backend
+              integration for web applications.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-label">
+                <span>Working Knowledge</span>
+                <span class="skill-tag-mono">Server</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="PHP proficiency" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- MySQL -->
+          <article class="skill-card reveal reveal-delay-1" data-level="70">
+            <div class="skill-top">
+              <span class="skill-category">Database</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="skill-name">MySQL</h3>
+            <p class="skill-desc">
+              Relational table design, CRUD SQL queries, data constraints, and linking database
+              records with PHP workflows.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-label">
+                <span>Working Knowledge</span>
+                <span class="skill-tag-mono">SQL</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="MySQL proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Basic Excel -->
+          <article class="skill-card reveal reveal-delay-2" data-level="65">
+            <div class="skill-top">
+              <span class="skill-category">Productivity</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="8" y1="13" x2="16" y2="13" />
+                  <line x1="8" y1="17" x2="16" y2="17" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="skill-name">Basic Excel</h3>
+            <p class="skill-desc">
+              Spreadsheet structuring, essential formulas, sorting, filtering, formatting, and
+              organizing academic or project datasets.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-label">
+                <span>Foundational</span>
+                <span class="skill-tag-mono">Data</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-label="Basic Excel proficiency" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section projects" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>03 / Selected Work</span>
+            </div>
+            <h2 class="section-title" id="projectsTitle">
+              Featured Projects
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="frontend">
+              Frontend
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="webapp">
+              Web Apps
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="fullstack">
+              Full-Stack
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Image Gallery -->
+          <article class="project-card reveal" data-categories="frontend">
+            <div class="project-media" role="button" tabindex="0" aria-label="Open details for Image Gallery project" data-project="gallery">
+              <img
+                src="assets/project-gallery.jpg"
+                alt="Preview mockup of the Image Gallery web application showing a dark masonry grid"
+                loading="lazy"
+              />
+              <div class="project-media-overlay">
+                <span>View Case Study</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">01</span>
+                <span class="project-type">Frontend UI</span>
+              </div>
+
+              <h3 class="project-title">Image Gallery</h3>
+              <p class="project-desc">
+                A responsive visual archive featuring clean grid layouts, category filtering,
+                smooth hover transitions, and an interactive lightbox view for browsing photos.
+              </p>
+
+              <ul class="tech-list" aria-label="Technologies used in Image Gallery">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm js-open-project" data-project="gallery">
+                  View Details
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Calculator -->
+          <article class="project-card reveal reveal-delay-1" data-categories="frontend webapp">
+            <div class="project-media" role="button" tabindex="0" aria-label="Open details for Calculator project" data-project="calculator">
+              <img
+                src="assets/project-calculator.jpg"
+                alt="Preview mockup of the dark-mode Calculator web application"
+                loading="lazy"
+              />
+              <div class="project-media-overlay">
+                <span>View Case Study</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">02</span>
+                <span class="project-type">Web App</span>
+              </div>
+
+              <h3 class="project-title">Calculator</h3>
+              <p class="project-desc">
+                A modern arithmetic calculator with tactile dark controls, keyboard support,
+                chained operations, percentage and sign toggles, and division-by-zero handling.
+              </p>
+
+              <ul class="tech-list" aria-label="Technologies used in Calculator">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm js-open-project" data-project="calculator">
+                  View Details
+                </button>
+                <button type="button" class="btn btn-outline btn-sm js-open-calculator" id="openCalcDemoBtn">
+                  Try Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="5 3 19 12 5 21 5 3" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Student Management System -->
+          <article class="project-card reveal reveal-delay-2" data-categories="webapp fullstack">
+            <div class="project-media" role="button" tabindex="0" aria-label="Open details for Student Management System project" data-project="sms">
+              <img
+                src="assets/project-sms.jpg"
+                alt="Preview mockup of the Student Management System table interface"
+                loading="lazy"
+              />
+              <div class="project-media-overlay">
+                <span>View Case Study</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">03</span>
+                <span class="project-type">Full-Stack</span>
+              </div>
+
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-desc">
+                A structured record-keeping application built to add, view, edit, search, and
+                delete student details efficiently using a relational database workflow.
+              </p>
+
+              <ul class="tech-list" aria-label="Technologies used in Student Management System">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm js-open-project" data-project="sms">
+                  View Details
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-note reveal">
+          Note: Project screenshots above are UI preview mockups created for portfolio presentation.
+          You can link your live URLs and GitHub repositories inside <code>script.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>04 / Contact</span>
+          </div>
+          <h2 class="section-title" id="contactTitle">
+            Get in Touch
+          </h2>
+          <p class="section-subtitle">
+            Have a question, project idea, or feedback on this portfolio? Send a message using
+            the form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              I am continuously improving my frontend and backend skills through coursework,
+              internships, and hands-on practice projects.
+            </p>
+
+            <!-- CUSTOMIZE: Add your real email, location, and profile links here when ready -->
+            <dl class="facts-list contact-details">
+              <div class="fact-row">
+                <dt>Role</dt>
+                <dd>BCA Student &amp; Frontend Developer</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Program</dt>
+                <dd>CodeAlpha Frontend Internship</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Email</dt>
+                <dd class="placeholder-note">Add your email in <code>index.html</code></dd>
+              </div>
+              <div class="fact-row">
+                <dt>Location</dt>
+                <dd class="placeholder-note">Add your city / region</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Profiles</dt>
+                <dd class="placeholder-note">Link GitHub &amp; LinkedIn in <code>index.html</code></dd>
+              </div>
+            </dl>
+
+            <div class="contact-resume-box">
+              <p>Looking for a concise summary of my skills and projects?</p>
+              <button type="button" class="btn btn-secondary btn-sm js-download-resume" id="contactResumeBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Resume
+              </button>
+            </div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay-1" id="contactForm" novalidate>
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="contactName">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="contactSubject"
+                name="subject"
+                placeholder="What is this regarding?"
+                required
+              />
+              <span class="field-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="contactMessage">Message <span class="req" aria-hidden="true">*</span></label>
+                <span class="char-count" id="charCount">0 / 500</span>
+              </div>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="5"
+                maxlength="500"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="contactSubmitBtn">
+              <span class="btn-label">Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+
+            <p class="form-note">
+              Frontend validation demo — no messages are transmitted externally until you connect
+              a form backend (PHP, Formspree, or EmailJS).
+            </p>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span id="formSuccessText">Thank you! Your message has been validated successfully.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span>Your Name</span>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <span class="footer-role">BCA Student &amp; Frontend Developer</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <span>Top</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5" />
+          <polyline points="5 12 12 5 19 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="container footer-bottom">
+      <p>CodeAlpha Frontend Development Internship &mdash; Task 3 Portfolio</p>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" data-close-modal="projectModal" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-media-wrap">
+        <img id="projectModalImg" src="" alt="" />
+      </div>
+
+      <div class="modal-body">
+        <div class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="projectModalType">Project</span>
+        </div>
+        <h3 class="modal-title" id="projectModalTitle">Project Title</h3>
+        <p class="modal-desc" id="projectModalDesc"></p>
+
+        <h4 class="modal-subtitle">Key Highlights</h4>
+        <ul class="modal-features" id="projectModalFeatures"></ul>
+
+        <h4 class="modal-subtitle">Technologies</h4>
+        <ul class="tech-list" id="projectModalTech"></ul>
+
+        <div class="modal-footer-note" id="projectModalFooter">
+          <span class="modal-hint">Add your GitHub repo or live demo URL in <code>script.js</code> inside <code>PROJECTS_DATA</code>.</span>
+          <button type="button" class="btn btn-outline btn-sm js-open-calculator" id="modalCalcDemoBtn" hidden>
+            Try Live Calculator
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESUME MODAL ==================== -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-dialog modal-md">
+      <button type="button" class="modal-close" data-close-modal="resumeModal" aria-label="Close resume dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-body">
+        <div class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>Resume Download</span>
+        </div>
+        <h3 class="modal-title" id="resumeModalTitle">Link your real resume PDF</h3>
+        <p class="modal-desc">
+          No fake personal details or contact information have been added to this portfolio.
+          To enable direct PDF downloads, add your real resume file as <code>resume.pdf</code>
+          in this folder and set <code>RESUME_FILE_PATH</code> inside <code>script.js</code>.
+        </p>
+        <p class="modal-desc">
+          In the meantime, you can download a clean, print-ready blank resume template with
+          editable placeholders and your stated skills and projects.
+        </p>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="downloadTemplateBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Editable Template
+          </button>
+          <button type="button" class="btn btn-secondary" data-close-modal="resumeModal">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LIVE CALCULATOR DEMO MODAL ==================== -->
+  <div class="modal-backdrop" id="calculatorModal" role="dialog" aria-modal="true" aria-labelledby="calcModalTitle" hidden>
+    <div class="modal-dialog modal-sm">
+      <button type="button" class="modal-close" data-close-modal="calculatorModal" aria-label="Close calculator demo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-body calc-modal-body">
+        <div class="calc-header">
+          <h3 class="calc-title" id="calcModalTitle">Interactive Calculator</h3>
+          <span class="calc-badge">Keyboard Ready</span>
+        </div>
+
+        <div class="calc-display" aria-live="polite">
+          <div class="calc-expression" id="calcExpression">&nbsp;</div>
+          <div class="calc-result" id="calcResult">0</div>
+        </div>
+
+        <div class="calc-keys" id="calcKeys" role="group" aria-label="Calculator buttons">
+          <button type="button" class="calc-key calc-fn" data-action="clear">AC</button>
+          <button type="button" class="calc-key calc-fn" data-action="backspace" aria-label="Backspace">&#9003;</button>
+          <button type="button" class="calc-key calc-fn" data-action="percent">%</button>
+          <button type="button" class="calc-key calc-op" data-value="/">÷</button>
+
+          <button type="button" class="calc-key" data-value="7">7</button>
+          <button type="button" class="calc-key" data-value="8">8</button>
+          <button type="button" class="calc-key" data-value="9">9</button>
+          <button type="button" class="calc-key calc-op" data-value="*">×</button>
+
+          <button type="button" class="calc-key" data-value="4">4</button>
+          <button type="button" class="calc-key" data-value="5">5</button>
+          <button type="button" class="calc-key" data-value="6">6</button>
+          <button type="button" class="calc-key calc-op" data-value="-">−</button>
+
+          <button type="button" class="calc-key" data-value="1">1</button>
+          <button type="button" class="calc-key" data-value="2">2</button>
+          <button type="button" class="calc-key" data-value="3">3</button>
+          <button type="button" class="calc-key calc-op" data-value="+">+</button>
+
+          <button type="button" class="calc-key calc-fn" data-action="sign">±</button>
+          <button type="button" class="calc-key" data-value="0">0</button>
+          <button type="button" class="calc-key" data-value=".">.</button>
+          <button type="button" class="calc-key calc-eq" data-action="equals">=</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
